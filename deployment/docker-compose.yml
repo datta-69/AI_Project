@@ -1,0 +1,17 @@
+services:
+  promptshield:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    network_mode: host
+    environment:
+      MODEL_PATH: /app/machine_learning/saved_models/best_model.joblib
+      DATABASE_URL: sqlite:////data/detections.sqlite3
+      PERFORMANCE_REPORT_PATH: /app/machine_learning/evaluation_results/metrics/model_performance.json
+      PERFORMANCE_FIGURES_DIR: /app/machine_learning/evaluation_results/charts
+      PERFORMANCE_CONFUSION_MATRICES_DIR: /app/machine_learning/evaluation_results/confusion_matrices
+      MAX_PROMPT_CHARS: "10000"
+    volumes:
+      - ../machine_learning/saved_models:/app/machine_learning/saved_models:ro
+      - ../backend/instance:/data
+    restart: unless-stopped

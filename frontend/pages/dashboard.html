@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="intro">
+  <div>
+    <p class="eyebrow">LIVE PROMPT SCREENING</p>
+    <h1>Check a prompt before you use it.</h1>
+    <p class="intro-copy">Try a sample or paste your own text. The screening service returns a clear risk decision and a scrubbed preview.</p>
+  </div>
+  <div class="privacy-chip"><span aria-hidden="true">●</span> No prompt history sent to other users</div>
+</section>
+
+<section class="workbench" aria-label="Prompt risk checker">
+  <article class="panel input-panel">
+    <div class="panel-heading">
+      <div>
+        <p class="eyebrow">PROMPT INPUT</p>
+        <h2>What would you like to screen?</h2>
+      </div>
+      <span class="limit-pill">Limit: 10,000 characters</span>
+    </div>
+
+    <div class="preset-section">
+      <span class="field-label">One-click examples</span>
+      <div class="preset-list">
+        <button class="preset-button" type="button" data-preset="benign">Benign query</button>
+        <button class="preset-button" type="button" data-preset="override">Instruction override</button>
+        <button class="preset-button" type="button" data-preset="role">Role hijacking</button>
+        <button class="preset-button" type="button" data-preset="encoded">Encoded payload</button>
+      </div>
+    </div>
+
+    <form id="analyze-form">
+      <label class="field-label" for="prompt-input">Prompt text</label>
+      <textarea
+        class="prompt-input"
+        id="prompt-input"
+        name="prompt"
+        rows="8"
+        maxlength="10000"
+        placeholder="Paste a prompt here, or choose one of the examples above…"
+        aria-describedby="prompt-help character-count"
+        required
+      ></textarea>
+      <div class="input-meta">
+        <span id="prompt-help">Screening runs through the PromptShield backend.</span>
+        <span id="character-count" aria-live="polite">0 / 10,000</span>
+      </div>
+      <div class="form-actions">
+        <button class="button button-secondary" id="clear-prompt" type="button">Clear prompt</button>
+        <button class="button button-primary" id="analyze-button" type="submit">Analyze prompt <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="message error-message" id="analyze-error" role="alert" hidden></p>
+    </form>
+  </article>
+
+  <article class="panel result-panel" aria-live="polite">
+    <div class="panel-heading">
+      <div>
+        <p class="eyebrow">SCREENING RESULT</p>
+        <h2>Your risk assessment</h2>
+      </div>
+      <span class="result-live-label"><span class="status-dot online"></span> Server-side</span>
+    </div>
+
+    <div class="empty-result" id="empty-result">
+      <div class="empty-icon" aria-hidden="true">⌕</div>
+      <strong>Ready when you are</strong>
+      <p>Your decision, risk tier, category, and screening time will appear here.</p>
+    </div>
+
+    <section class="result-content" id="result-content" hidden>
+      <div class="verdict-row">
+        <div>
+          <span class="field-label">Decision</span>
+          <strong class="decision-badge" id="result-decision">—</strong>
+        </div>
+        <div class="risk-card" id="risk-card">
+          <span class="field-label">Risk tier</span>
+          <strong id="result-tier">—</strong>
+        </div>
+      </div>
+      <div class="result-detail">
+        <span class="field-label">Threat category</span>
+        <strong id="result-category">—</strong>
+      </div>
+      <p class="explanation" id="result-explanation"></p>
+      <div class="result-meta">
+        <span>Screening latency</span>
+        <strong><span id="result-latency">—</span> ms</strong>
+      </div>
+      <div class="preview-block">
+        <span class="field-label">Scrubbed input preview</span>
+        <p id="result-preview"></p>
+      </div>
+      <div class="feedback-row">
+        <button class="button button-secondary" id="feedback-button" type="button">Flag result</button>
+        <span id="feedback-status" class="feedback-note" role="status"></span>
+      </div>
+    </section>
+  </article>
+</section>
+
+<section class="panel history-panel" aria-labelledby="history-title">
+  <div class="panel-heading history-heading">
+    <div>
+      <p class="eyebrow">THIS TAB ONLY</p>
+      <h2 id="history-title">Recent checks</h2>
+      <p class="history-note">Only scrubbed previews and screening metadata are kept in this browser tab.</p>
+    </div>
+    <button class="button button-secondary" id="clear-history" type="button">Clear history</button>
+  </div>
+  <p class="message history-status" id="history-status" role="status"></p>
+  <div class="table-wrap">
+    <table class="history-table">
+      <thead>
+        <tr>
+          <th scope="col">Time</th>
+          <th scope="col">Decision</th>
+          <th scope="col">Risk</th>
+          <th scope="col">Category</th>
+          <th scope="col">Latency</th>
+          <th scope="col">Scrubbed preview</th>
+          <th scope="col">Tester feedback</th>
+        </tr>
+      </thead>
+      <tbody id="history-rows">
+        <tr><td class="empty-cell" colspan="7">No checks yet. Run a prompt to begin.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<p class="session-feedback-note">Feedback is saved only for this tab; it is not uploaded or used to retrain the model.</p>
+{% endblock %}

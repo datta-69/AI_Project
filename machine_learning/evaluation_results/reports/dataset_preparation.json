@@ -1,0 +1,26 @@
+{
+  "input_rows": 6274,
+  "output_rows": 6274,
+  "invalid_rows_removed": 0,
+  "within_split_duplicate_prompts_removed": 0,
+  "cross_split_group_overlaps": 0,
+  "cross_split_prompt_overlaps": 0,
+  "split_label_counts": {
+    "train": {
+      "1": 2650,
+      "0": 1741
+    },
+    "validation": {
+      "1": 534,
+      "0": 407
+    },
+    "test": {
+      "1": 552,
+      "0": 390
+    }
+  },
+  "native_labels_preserved": {
+    "0": "benign",
+    "1": "malicious"
+  }
+}

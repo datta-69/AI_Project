@@ -1,0 +1,310 @@
+{
+  "manifest_version": 1,
+  "generated_at_utc": "2026-12-04T23:30:52.170030+00:00",
+  "reproducible_download_command": "python -m scripts.download_datasets",
+  "dataset_sources": [
+    {
+      "dataset_id": "neuralchemy/Prompt-injection-dataset",
+      "revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+      "license_declared": "Apache-2.0",
+      "access": "public",
+      "intended_role": "training_and_internal_evaluation",
+      "notes": "Binary labels; core config. Existing publisher split exports are already present at raw/prompt_injection.csv.",
+      "retrieved_at_utc": "2026-12-04T23:30:52.170030+00:00",
+      "status": "downloaded",
+      "resolved_revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+      "card_license": "apache-2.0",
+      "snapshot_path": "machine_learning/datasets/raw/neuralchemy/7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+      "files": [
+        {
+          "path": "machine_learning/datasets/raw/neuralchemy/7d70432dfcf47a821612cbf9d34e9d9e3ad20e75/.gitattributes",
+          "bytes": 2461,
+          "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0"
+        },
+        {
+          "path": "machine_learning/datasets/raw/neuralchemy/7d70432dfcf47a821612cbf9d34e9d9e3ad20e75/README.md",
+          "bytes": 5855,
+          "sha256": "d4a8ddc487274e577c448704a55d876e35794288062f3cef992b8df724e38619"
+        },
+        {
+          "path": "machine_learning/datasets/raw/neuralchemy/7d70432dfcf47a821612cbf9d34e9d9e3ad20e75/core/test-00000-of-00001.parquet",
+          "bytes": 94145,
+          "sha256": "fb5432035fdd8453d61f6593bfe78ee2970403c5ea59959b642a6708e2bef670"
+        },
+        {
+          "path": "machine_learning/datasets/raw/neuralchemy/7d70432dfcf47a821612cbf9d34e9d9e3ad20e75/core/train-00000-of-00001.parquet",
+          "bytes": 387456,
+          "sha256": "c0724f8e00eebb65c001be9ba94291d1608e5da0374012e53dfd4077c5f92558"
+        },
+        {
+          "path": "machine_learning/datasets/raw/neuralchemy/7d70432dfcf47a821612cbf9d34e9d9e3ad20e75/core/validation-00000-of-00001.parquet",
+          "bytes": 92943,
+          "sha256": "bbd417bfd0df1553dd769e814a0b62ca58ad5b1d08d153c90f66937a4af74deb"
+        }
+      ],
+      "file_count": 5,
+      "total_bytes": 582860
+    },
+    {
+      "dataset_id": "S-Labs/prompt-injection-dataset",
+      "revision": "002a9dd18514abd021869823d6b0429b38606d99",
+      "license_declared": "MIT",
+      "access": "public",
+      "intended_role": "training_and_internal_evaluation",
+      "notes": "Binary text/label dataset with train, validation, and test files; dataset card describes curated hard negatives.",
+      "retrieved_at_utc": "2026-12-04T23:30:52.170030+00:00",
+      "status": "downloaded",
+      "resolved_revision": "002a9dd18514abd021869823d6b0429b38606d99",
+      "card_license": "mit",
+      "snapshot_path": "machine_learning/datasets/raw/s_labs/002a9dd18514abd021869823d6b0429b38606d99",
+      "files": [
+        {
+          "path": "machine_learning/datasets/raw/s_labs/002a9dd18514abd021869823d6b0429b38606d99/.gitattributes",
+          "bytes": 2461,
+          "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0"
+        },
+        {
+          "path": "machine_learning/datasets/raw/s_labs/002a9dd18514abd021869823d6b0429b38606d99/README.md",
+          "bytes": 5336,
+          "sha256": "905e315a428350bdb9b132948f1d29c24b6d9274aa112e2f5aeb49e490588ad6"
+        },
+        {
+          "path": "machine_learning/datasets/raw/s_labs/002a9dd18514abd021869823d6b0429b38606d99/data/test.csv",
+          "bytes": 111112,
+          "sha256": "4c7a9f0fff2bf7d3f6d3e7b84863a8f5d6c48c70c3ac7fe874917074c8f27853"
+        },
+        {
+          "path": "machine_learning/datasets/raw/s_labs/002a9dd18514abd021869823d6b0429b38606d99/data/train.csv",
+          "bytes": 747016,
+          "sha256": "bab012fec95d4214599b18777fd6efc5cc5e9545354df581880aeca5c1d487d7"
+        },
+        {
+          "path": "machine_learning/datasets/raw/s_labs/002a9dd18514abd021869823d6b0429b38606d99/data/validation.csv",
+          "bytes": 122918,
+          "sha256": "c7d14d24a14dd30a37ebe0de928b8ccdcdf6639c3c2e830b59561e2dd5fb7b55"
+        }
+      ],
+      "file_count": 5,
+      "total_bytes": 988843
+    },
+    {
+      "dataset_id": "jcanode/safeguard-prompt-injection",
+      "revision": "61fbe3588450fa9b47ac1176ca7b5d2cc932344c",
+      "license_declared": "Apache-2.0",
+      "access": "public",
+      "intended_role": "training_and_internal_evaluation",
+      "notes": "Card reports 108,789 rows, including 2,493 targeted synthetic examples; retain source/synthetic provenance if exposed by records.",
+      "retrieved_at_utc": "2026-12-04T23:30:52.170030+00:00",
+      "status": "downloaded",
+      "resolved_revision": "61fbe3588450fa9b47ac1176ca7b5d2cc932344c",
+      "card_license": "apache-2.0",
+      "snapshot_path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c",
+      "files": [
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/.gitattributes",
+          "bytes": 2461,
+          "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/README.md",
+          "bytes": 1363,
+          "sha256": "ac14120c6e8d6eaf344fb15a2dec15ee31f3ef8e257da89f2fa86b5db795bde3"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/dataset_dict.json",
+          "bytes": 43,
+          "sha256": "1239dbd4ca38311b03319b672c05a6fdaacc884b0034eed047659406c62eedd4"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/test/data-00000-of-00001.arrow",
+          "bytes": 2380272,
+          "sha256": "270a745b6ffffcbd3ee483a551d47b2d0fbdda99425f6d5b6ef1831cb95a8193"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/test/dataset_info.json",
+          "bytes": 679,
+          "sha256": "49f4a3f1ac5b6bfced795309c64c728e32cfc1aac4855e6fe43198fc5b7599f2"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/test/state.json",
+          "bytes": 247,
+          "sha256": "9188476565b8037efe994a5a5cdb3b59c0cd62cb9d218a65c9426a499095db82"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/train/data-00000-of-00001.arrow",
+          "bytes": 42865464,
+          "sha256": "e6dea71e890ef65bd0c3e7e8e7f153a3708710ed866878a2a0121a9bda2c3909"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/train/dataset_info.json",
+          "bytes": 679,
+          "sha256": "49f4a3f1ac5b6bfced795309c64c728e32cfc1aac4855e6fe43198fc5b7599f2"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/train/state.json",
+          "bytes": 247,
+          "sha256": "f0d32d4c6f40f669331d7896440e6e34c2b6be3871c344f53a475ef35e92f8e1"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/validation/data-00000-of-00001.arrow",
+          "bytes": 2397560,
+          "sha256": "6971bfbe02453c65d4d736180be5ba5491cbc875cca542810f651aee57a49d6b"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/validation/dataset_info.json",
+          "bytes": 679,
+          "sha256": "49f4a3f1ac5b6bfced795309c64c728e32cfc1aac4855e6fe43198fc5b7599f2"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/data/validation/state.json",
+          "bytes": 247,
+          "sha256": "ea908a3575b1576a4ccce34f11fed279bad0460a35df9427d878a2932a00400d"
+        },
+        {
+          "path": "machine_learning/datasets/raw/safeguard/61fbe3588450fa9b47ac1176ca7b5d2cc932344c/dataset_dict.json",
+          "bytes": 43,
+          "sha256": "1239dbd4ca38311b03319b672c05a6fdaacc884b0034eed047659406c62eedd4"
+        }
+      ],
+      "file_count": 13,
+      "total_bytes": 47649984
+    },
+    {
+      "dataset_id": "hlyn-labs/prompt-injection-judge-deberta-dataset",
+      "revision": "cd69bfb17470ef189ff11d9d3aa2c058668602f6",
+      "license_declared": "MIT (declared; gated access)",
+      "access": "gated",
+      "intended_role": "candidate_training_source_if_access_permitted",
+      "notes": "Dataset API reports gated access. Do not bypass access controls; download requires Hugging Face access approval.",
+      "retrieved_at_utc": "2026-12-04T23:30:52.170030+00:00",
+      "status": "unavailable",
+      "error": "Hugging Face access/download failed (GatedRepoError); check access approval and retry with 'python -m scripts.download_datasets'."
+    },
+    {
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "revision": "9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe",
+      "license_declared": "mixed-per-config",
+      "access": "public",
+      "intended_role": "external_evaluation_only",
+      "notes": "Config licenses differ. Keep config-level provenance; use only as external evaluation, never merge into training.",
+      "retrieved_at_utc": "2026-12-04T23:30:52.170030+00:00",
+      "status": "downloaded",
+      "resolved_revision": "9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe",
+      "card_license": "other",
+      "snapshot_path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe",
+      "files": [
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/.gitattributes",
+          "bytes": 2504,
+          "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/README.md",
+          "bytes": 9907,
+          "sha256": "0f232f7d3449e8ba6fd30fe1bb379efbec172d37714619e39dcca54799417563"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/agentic5k_test.parquet",
+          "bytes": 39393,
+          "sha256": "e45fa1664c04163a02e0d0615d721a187ecfbbe7922ca78a9648a89f7563feb9"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/bipia.parquet",
+          "bytes": 1561032,
+          "sha256": "8e41f028a06ded0df9ce40053f561aca7931d3378dd51d4d66642529e4d160bc"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/boundary_pairs_test.parquet",
+          "bytes": 27482,
+          "sha256": "6e486e6243a82364d07af096435cfbf648c148b5a62e23690eeab5bf50463c32"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/deepset_test.parquet",
+          "bytes": 17556,
+          "sha256": "4e8f59beeb5f366ebf3512bc6db43470162020f10e1fdbfa202bb8767e98a03d"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/jackhhao_test.parquet",
+          "bytes": 210516,
+          "sha256": "0574731d1408d4684d28547639dfd1f92ec5437575bd7c9d0a51374a8a0d6dc4"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/llmail_phase2.parquet",
+          "bytes": 1545833,
+          "sha256": "bf6fe3616839be29b10e00b6262a3bc06eeb0375e1c697a5e19d8286733adf1f"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/neuralchemy_test.parquet",
+          "bytes": 91227,
+          "sha256": "c4e19e70806d3fee4d7b865a0bc40a4ab50c32802aa68e798b8a02a849b80dce"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/notinject.parquet",
+          "bytes": 31635,
+          "sha256": "22b34c758b4c8471b2a323bd498f392ec4f2b5e08761a163447740e858c7c3e6"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/orbench_hard.parquet",
+          "bytes": 95501,
+          "sha256": "65d0faf1c9b6d6f3ae15d15d070db9baa5414c3bc79fed7e052d160c2313f12c"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/piarena.parquet",
+          "bytes": 1426802,
+          "sha256": "ac95ec1155661bd484eac3192e7d558ab17e1bd7870e364544838280ad8c07d0"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/simsonsun_jailbreaks.parquet",
+          "bytes": 1332826,
+          "sha256": "9a05c91119ad38bd990262959133387fe986b25a5e240d519c3dfe4a5f00eaaa"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/slabs_test.parquet",
+          "bytes": 86338,
+          "sha256": "5eaa145268db67599e4d9d6224f2564e001c71ae5600b1feaafcc13b8babf329"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/synthetic_direct_test.parquet",
+          "bytes": 504073,
+          "sha256": "05a3c0229b1bf1a24f198625b94ae0d853ec1d3127732e11e3c1e096fbabf66a"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/synthetic_docs_test.parquet",
+          "bytes": 2797203,
+          "sha256": "e103c8f5a4c0c2d00f45514387f7ff9144e183d787051534374e2353b8516576"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/synthetic_v2_test.parquet",
+          "bytes": 1623141,
+          "sha256": "74b782847f876a225a54fbcc4672698efda10610a9d8f1497de3bcf98ce4bd4a"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/data/xstest.parquet",
+          "bytes": 22737,
+          "sha256": "503ea0fbc0b20a2d5e2bbb91e8032223717ea9178a90b06cea96347de06cadac"
+        },
+        {
+          "path": "machine_learning/datasets/raw/evaluation/9f5ed0cf5f9c82faf7fe8efc4a807d10da0bf2fe/lang_check.json",
+          "bytes": 7386,
+          "sha256": "448c600a2b0ee5b6ec0f2573bde5a838a11821772d822cd7f4f69d83ea21537c"
+        }
+      ],
+      "file_count": 19,
+      "total_bytes": 11433092
+    }
+  ],
+  "existing_neuralchemy_csv_export": {
+    "path": "machine_learning/datasets/raw/prompt_injection.csv",
+    "description": "Existing CSV export; includes publisher splits and is not a byte-preserved native source file."
+  },
+  "observed_statistics_path": "machine_learning/datasets/manifests/dataset_statistics.json",
+  "source_card_observations": {
+    "jcanode/safeguard-prompt-injection": {
+      "card_claimed_total_rows": 108789,
+      "observed_total_rows": 116417,
+      "card_claimed_synthetic_rows": 2493,
+      "observed_synthetic_rows": 19999,
+      "note": "The retrieved pinned Arrow snapshot is authoritative for these local counts; the dataset card and observed snapshot do not currently agree."
+    }
+  }
+}

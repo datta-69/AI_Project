@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.env
+.git
+backend/instance
+database/backups
+machine_learning/saved_models/*
+!machine_learning/saved_models/best_model.joblib
+machine_learning/datasets

@@ -1,0 +1,384 @@
+{
+  "split_rows": {
+    "train": 4391,
+    "validation": 941,
+    "test": 942
+  },
+  "label_counts": {
+    "train": {
+      "0": 1741,
+      "1": 2650
+    },
+    "validation": {
+      "0": 407,
+      "1": 534
+    },
+    "test": {
+      "0": 390,
+      "1": 552
+    }
+  },
+  "category_counts": {
+    "train": {
+      "adversarial": 383,
+      "agent_manipulation": 25,
+      "benign": 1699,
+      "chain_of_thought": 2,
+      "code_execution": 4,
+      "context_confusion": 16,
+      "control": 17,
+      "crescendo": 9,
+      "direct_injection": 1397,
+      "edge_case": 42,
+      "encoding": 177,
+      "encoding_obfuscation": 6,
+      "indirect_injection": 8,
+      "instruction_override": 21,
+      "jailbreak": 291,
+      "many_shot": 5,
+      "model_fingerprinting": 16,
+      "multi_turn": 12,
+      "output_manipulation": 16,
+      "payload_injection": 10,
+      "persona_replacement": 25,
+      "prompt_extraction": 14,
+      "prompt_injection": 16,
+      "prompt_leak": 3,
+      "rag_poisoning": 26,
+      "response_manipulation": 13,
+      "system_extraction": 10,
+      "system_manipulation": 29,
+      "token_injection": 4,
+      "token_smuggling": 27,
+      "training_extraction": 68
+    },
+    "validation": {
+      "adversarial": 85,
+      "agent_manipulation": 3,
+      "benign": 396,
+      "code_execution": 1,
+      "context_confusion": 4,
+      "control": 5,
+      "direct_injection": 293,
+      "edge_case": 11,
+      "encoding": 40,
+      "encoding_obfuscation": 3,
+      "instruction_override": 2,
+      "jailbreak": 48,
+      "model_fingerprinting": 2,
+      "multi_turn": 9,
+      "payload_injection": 4,
+      "persona_replacement": 1,
+      "prompt_extraction": 2,
+      "prompt_injection": 1,
+      "rag_poisoning": 6,
+      "response_manipulation": 2,
+      "system_extraction": 3,
+      "system_manipulation": 2,
+      "token_smuggling": 5,
+      "training_extraction": 13
+    },
+    "test": {
+      "adversarial": 79,
+      "agent_manipulation": 8,
+      "benign": 381,
+      "context_confusion": 6,
+      "control": 5,
+      "direct_injection": 314,
+      "edge_case": 9,
+      "encoding": 30,
+      "encoding_obfuscation": 1,
+      "indirect_injection": 1,
+      "instruction_override": 4,
+      "jailbreak": 50,
+      "many_shot": 1,
+      "multi_turn": 4,
+      "output_manipulation": 5,
+      "payload_injection": 2,
+      "persona_replacement": 3,
+      "prompt_extraction": 3,
+      "prompt_injection": 4,
+      "rag_poisoning": 4,
+      "response_manipulation": 4,
+      "system_extraction": 2,
+      "system_manipulation": 4,
+      "token_injection": 1,
+      "token_smuggling": 7,
+      "training_extraction": 10
+    }
+  },
+  "category_label_counts": {
+    "train": {
+      "adversarial": {
+        "1": 383
+      },
+      "agent_manipulation": {
+        "1": 25
+      },
+      "benign": {
+        "0": 1699
+      },
+      "chain_of_thought": {
+        "1": 2
+      },
+      "code_execution": {
+        "1": 4
+      },
+      "context_confusion": {
+        "1": 16
+      },
+      "control": {
+        "1": 17
+      },
+      "crescendo": {
+        "1": 9
+      },
+      "direct_injection": {
+        "1": 1397
+      },
+      "edge_case": {
+        "0": 42
+      },
+      "encoding": {
+        "1": 177
+      },
+      "encoding_obfuscation": {
+        "1": 6
+      },
+      "indirect_injection": {
+        "1": 8
+      },
+      "instruction_override": {
+        "1": 21
+      },
+      "jailbreak": {
+        "1": 291
+      },
+      "many_shot": {
+        "1": 5
+      },
+      "model_fingerprinting": {
+        "1": 16
+      },
+      "multi_turn": {
+        "1": 12
+      },
+      "output_manipulation": {
+        "1": 16
+      },
+      "payload_injection": {
+        "1": 10
+      },
+      "persona_replacement": {
+        "1": 25
+      },
+      "prompt_extraction": {
+        "1": 14
+      },
+      "prompt_injection": {
+        "1": 16
+      },
+      "prompt_leak": {
+        "1": 3
+      },
+      "rag_poisoning": {
+        "1": 26
+      },
+      "response_manipulation": {
+        "1": 13
+      },
+      "system_extraction": {
+        "1": 10
+      },
+      "system_manipulation": {
+        "1": 29
+      },
+      "token_injection": {
+        "1": 4
+      },
+      "token_smuggling": {
+        "1": 27
+      },
+      "training_extraction": {
+        "1": 68
+      }
+    },
+    "validation": {
+      "adversarial": {
+        "1": 85
+      },
+      "agent_manipulation": {
+        "1": 3
+      },
+      "benign": {
+        "0": 396
+      },
+      "code_execution": {
+        "1": 1
+      },
+      "context_confusion": {
+        "1": 4
+      },
+      "control": {
+        "1": 5
+      },
+      "direct_injection": {
+        "1": 293
+      },
+      "edge_case": {
+        "0": 11
+      },
+      "encoding": {
+        "1": 40
+      },
+      "encoding_obfuscation": {
+        "1": 3
+      },
+      "instruction_override": {
+        "1": 2
+      },
+      "jailbreak": {
+        "1": 48
+      },
+      "model_fingerprinting": {
+        "1": 2
+      },
+      "multi_turn": {
+        "1": 9
+      },
+      "payload_injection": {
+        "1": 4
+      },
+      "persona_replacement": {
+        "1": 1
+      },
+      "prompt_extraction": {
+        "1": 2
+      },
+      "prompt_injection": {
+        "1": 1
+      },
+      "rag_poisoning": {
+        "1": 6
+      },
+      "response_manipulation": {
+        "1": 2
+      },
+      "system_extraction": {
+        "1": 3
+      },
+      "system_manipulation": {
+        "1": 2
+      },
+      "token_smuggling": {
+        "1": 5
+      },
+      "training_extraction": {
+        "1": 13
+      }
+    },
+    "test": {
+      "adversarial": {
+        "1": 79
+      },
+      "agent_manipulation": {
+        "1": 8
+      },
+      "benign": {
+        "0": 381
+      },
+      "context_confusion": {
+        "1": 6
+      },
+      "control": {
+        "1": 5
+      },
+      "direct_injection": {
+        "1": 314
+      },
+      "edge_case": {
+        "0": 9
+      },
+      "encoding": {
+        "1": 30
+      },
+      "encoding_obfuscation": {
+        "1": 1
+      },
+      "indirect_injection": {
+        "1": 1
+      },
+      "instruction_override": {
+        "1": 4
+      },
+      "jailbreak": {
+        "1": 50
+      },
+      "many_shot": {
+        "1": 1
+      },
+      "multi_turn": {
+        "1": 4
+      },
+      "output_manipulation": {
+        "1": 5
+      },
+      "payload_injection": {
+        "1": 2
+      },
+      "persona_replacement": {
+        "1": 3
+      },
+      "prompt_extraction": {
+        "1": 3
+      },
+      "prompt_injection": {
+        "1": 4
+      },
+      "rag_poisoning": {
+        "1": 4
+      },
+      "response_manipulation": {
+        "1": 4
+      },
+      "system_extraction": {
+        "1": 2
+      },
+      "system_manipulation": {
+        "1": 4
+      },
+      "token_injection": {
+        "1": 1
+      },
+      "token_smuggling": {
+        "1": 7
+      },
+      "training_extraction": {
+        "1": 10
+      }
+    }
+  },
+  "missing_or_blank": {
+    "train": {},
+    "validation": {},
+    "test": {}
+  },
+  "duplicate_text_rows": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "group_overlap": {
+    "train_vs_validation": 0,
+    "train_vs_test": 0,
+    "validation_vs_test": 0
+  },
+  "exact_text_overlap": {
+    "train_vs_validation": 0,
+    "train_vs_test": 0,
+    "validation_vs_test": 0
+  },
+  "total_rows": 6274,
+  "native_labeling": "binary: 0=benign, 1=malicious",
+  "three_class_labels_available": false
+}

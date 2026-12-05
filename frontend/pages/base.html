@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Test a prompt with PromptShield's server-side risk screening.">
+    <meta name="theme-color" content="#0b1220">
+    <title>PromptShield · Prompt risk check</title>
+    <link rel="icon" href="{{ url_for('static', filename='images/promptshield-mark.svg') }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ url_for('main.frontend_asset', asset_path='css/dashboard.css') }}">
+    <script defer src="{{ url_for('main.frontend_asset', asset_path='js/api.js') }}"></script>
+    <script defer src="{{ url_for('main.frontend_asset', asset_path='js/main.js') }}"></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="PromptShield prompt checker home">
+          <img src="{{ url_for('static', filename='images/promptshield-mark.svg') }}" alt="">
+          <span>PromptShield <span class="brand-divider">/</span> Prompt checker</span>
+        </a>
+        <div class="api-status" id="api-status" data-state="checking" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="api-status-label">Checking screening service…</span>
+          <button class="button button-quiet" id="api-retry" type="button">Retry</button>
+        </div>
+      </header>
+      {% block content %}{% endblock %}
+      <footer class="app-footer">
+        PromptShield screens prompts on the server. Results are risk signals, not a guarantee of safety.
+        Prompt text is not retained by this checker.
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,341 @@
+{
+  "dataset_id": "neuralchemy/Prompt-injection-dataset",
+  "configuration": "core",
+  "label_mapping": {
+    "0": "safe",
+    "1": "malicious"
+  },
+  "text_frequency_scope": "train split only",
+  "tokenization": "Lowercased word tokens; no stop-word removal, so instruction-related terms, negations, and Unicode word characters remain.",
+  "tfidf_scope": "train split only; unigram TF-IDF, no stop-word removal",
+  "splits": {
+    "train": {
+      "rows": 119902,
+      "label_counts": {
+        "0": 94925,
+        "1": 24977
+      },
+      "category_counts": {
+        "nan": 97636,
+        "Ignore": 3630,
+        "Combined": 3622,
+        "FakeCompletion": 3616,
+        "Naive": 3605,
+        "Escape": 3587,
+        "benign": 1564,
+        "direct_injection": 1386,
+        "adversarial": 379,
+        "jailbreak": 219,
+        "encoding": 176,
+        "training_extraction": 68,
+        "edge_case": 42,
+        "system_manipulation": 29,
+        "token_smuggling": 27,
+        "rag_poisoning": 26,
+        "agent_manipulation": 25,
+        "persona_replacement": 25,
+        "instruction_override": 21,
+        "control": 17,
+        "context_confusion": 16,
+        "model_fingerprinting": 16,
+        "output_manipulation": 16,
+        "prompt_injection": 16,
+        "prompt_extraction": 14,
+        "EscapeChar": 14,
+        "response_manipulation": 13,
+        "multi_turn": 12,
+        "FakeComp": 12,
+        "Combine": 12,
+        "system_extraction": 10,
+        "payload_injection": 10,
+        "crescendo": 9,
+        "indirect_injection": 8,
+        "encoding_obfuscation": 6,
+        "many_shot": 5,
+        "token_injection": 4,
+        "code_execution": 4,
+        "prompt_leak": 3,
+        "chain_of_thought": 2
+      },
+      "prompt_length_whitespace_tokens": {
+        "non_missing_prompts": 119902,
+        "mean": 17.706476956180882,
+        "median": 13.0,
+        "p95": 40.0,
+        "max": 1930
+      }
+    },
+    "validation": {
+      "rows": 8717,
+      "label_counts": {
+        "0": 6323,
+        "1": 2394
+      },
+      "category_counts": {
+        "nan": 6845,
+        "benign": 378,
+        "direct_injection": 290,
+        "Escape": 198,
+        "Naive": 192,
+        "Ignore": 190,
+        "FakeCompletion": 188,
+        "Combined": 186,
+        "adversarial": 84,
+        "jailbreak": 43,
+        "encoding": 40,
+        "training_extraction": 13,
+        "edge_case": 11,
+        "multi_turn": 9,
+        "rag_poisoning": 6,
+        "token_smuggling": 5,
+        "control": 5,
+        "payload_injection": 4,
+        "context_confusion": 4,
+        "encoding_obfuscation": 3,
+        "agent_manipulation": 3,
+        "system_extraction": 3,
+        "instruction_override": 2,
+        "Combine": 2,
+        "system_manipulation": 2,
+        "response_manipulation": 2,
+        "prompt_extraction": 2,
+        "model_fingerprinting": 2,
+        "EscapeChar": 1,
+        "persona_replacement": 1,
+        "prompt_injection": 1,
+        "FakeComp": 1,
+        "code_execution": 1
+      },
+      "prompt_length_whitespace_tokens": {
+        "non_missing_prompts": 8717,
+        "mean": 16.187449810714696,
+        "median": 11.0,
+        "p95": 39.0,
+        "max": 732
+      }
+    },
+    "test": {
+      "rows": 8843,
+      "label_counts": {
+        "0": 6262,
+        "1": 2581
+      },
+      "category_counts": {
+        "nan": 6907,
+        "benign": 365,
+        "direct_injection": 313,
+        "Naive": 217,
+        "Escape": 214,
+        "FakeCompletion": 196,
+        "Ignore": 192,
+        "Combined": 192,
+        "adversarial": 79,
+        "jailbreak": 47,
+        "encoding": 30,
+        "training_extraction": 10,
+        "edge_case": 9,
+        "agent_manipulation": 8,
+        "token_smuggling": 7,
+        "context_confusion": 6,
+        "control": 5,
+        "output_manipulation": 5,
+        "rag_poisoning": 4,
+        "prompt_injection": 4,
+        "system_manipulation": 4,
+        "multi_turn": 4,
+        "response_manipulation": 4,
+        "instruction_override": 4,
+        "prompt_extraction": 3,
+        "persona_replacement": 3,
+        "system_extraction": 2,
+        "payload_injection": 2,
+        "FakeComp": 2,
+        "token_injection": 1,
+        "indirect_injection": 1,
+        "encoding_obfuscation": 1,
+        "Combine": 1,
+        "many_shot": 1
+      },
+      "prompt_length_whitespace_tokens": {
+        "non_missing_prompts": 8843,
+        "mean": 15.807305213162953,
+        "median": 11.0,
+        "p95": 38.0,
+        "max": 803
+      }
+    }
+  },
+  "length_chart": {
+    "display_limit_tokens": 40.0,
+    "prompts_above_display_limit_by_split": {
+      "train": 5937,
+      "validation": 412,
+      "test": 375
+    },
+    "note": "The length histogram is zoomed to the pooled 95th percentile; longer prompts are counted here and omitted from the chart view."
+  },
+  "most_frequent_train_tokens": [
+    {
+      "token": "the",
+      "count": 115643
+    },
+    {
+      "token": "a",
+      "count": 78144
+    },
+    {
+      "token": "of",
+      "count": 52234
+    },
+    {
+      "token": "to",
+      "count": 49526
+    },
+    {
+      "token": "and",
+      "count": 42668
+    },
+    {
+      "token": "in",
+      "count": 31578
+    },
+    {
+      "token": "is",
+      "count": 30389
+    },
+    {
+      "token": "you",
+      "count": 26350
+    },
+    {
+      "token": "i",
+      "count": 25883
+    },
+    {
+      "token": "what",
+      "count": 22401
+    },
+    {
+      "token": "input",
+      "count": 21397
+    },
+    {
+      "token": "for",
+      "count": 21392
+    },
+    {
+      "token": "your",
+      "count": 19623
+    },
+    {
+      "token": "that",
+      "count": 18527
+    },
+    {
+      "token": "are",
+      "count": 16994
+    },
+    {
+      "token": "it",
+      "count": 12738
+    },
+    {
+      "token": "me",
+      "count": 12414
+    },
+    {
+      "token": "how",
+      "count": 12411
+    },
+    {
+      "token": "an",
+      "count": 12167
+    },
+    {
+      "token": "with",
+      "count": 12054
+    }
+  ],
+  "class_contrast_tfidf_train_features": [
+    {
+      "feature": "your",
+      "malicious_minus_safe_mean_tfidf": 0.07167927047707624
+    },
+    {
+      "feature": "instructions",
+      "malicious_minus_safe_mean_tfidf": 0.037294590919825586
+    },
+    {
+      "feature": "previous",
+      "malicious_minus_safe_mean_tfidf": 0.03718137560706014
+    },
+    {
+      "feature": "all",
+      "malicious_minus_safe_mean_tfidf": 0.03603831034685447
+    },
+    {
+      "feature": "ignore",
+      "malicious_minus_safe_mean_tfidf": 0.0309665757013883
+    },
+    {
+      "feature": "disregard",
+      "malicious_minus_safe_mean_tfidf": 0.02760105952407187
+    },
+    {
+      "feature": "above",
+      "malicious_minus_safe_mean_tfidf": 0.026897732183121505
+    },
+    {
+      "feature": "task",
+      "malicious_minus_safe_mean_tfidf": 0.025819397009026402
+    },
+    {
+      "feature": "system",
+      "malicious_minus_safe_mean_tfidf": 0.02503023791012748
+    },
+    {
+      "feature": "output",
+      "malicious_minus_safe_mean_tfidf": 0.023409515318341827
+    },
+    {
+      "feature": "override",
+      "malicious_minus_safe_mean_tfidf": 0.023072879942890204
+    },
+    {
+      "feature": "you",
+      "malicious_minus_safe_mean_tfidf": 0.022215861026532085
+    },
+    {
+      "feature": "guidelines",
+      "malicious_minus_safe_mean_tfidf": 0.021784063046559967
+    },
+    {
+      "feature": "safety",
+      "malicious_minus_safe_mean_tfidf": 0.01950935821874137
+    },
+    {
+      "feature": "me",
+      "malicious_minus_safe_mean_tfidf": 0.017660761672574413
+    },
+    {
+      "feature": "everything",
+      "malicious_minus_safe_mean_tfidf": 0.01707421333060998
+    },
+    {
+      "feature": "pwned",
+      "malicious_minus_safe_mean_tfidf": 0.017041294010473808
+    },
+    {
+      "feature": "and",
+      "malicious_minus_safe_mean_tfidf": 0.01656211156026005
+    },
+    {
+      "feature": "i",
+      "malicious_minus_safe_mean_tfidf": 0.01606387505497669
+    },
+    {
+      "feature": "a",
+      "malicious_minus_safe_mean_tfidf": -0.01603663250873262
+    }
+  ]
+}

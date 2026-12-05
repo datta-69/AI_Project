@@ -1,0 +1,152 @@
+{
+  "rows": 8843,
+  "held_out_split": "internal_test",
+  "original": {
+    "accuracy": 0.9787402465226733,
+    "macro_f1": 0.9741241279319163,
+    "confusion_matrix": [
+      [
+        6195,
+        67
+      ],
+      [
+        121,
+        2460
+      ]
+    ],
+    "false_positive_rate": 0.010699457042478442,
+    "false_negative_rate": 0.046881053855094924
+  },
+  "prompt_length_buckets": {
+    "short_le_256_chars": {
+      "accuracy": 0.9800188058298073,
+      "macro_f1": 0.9754018182613489,
+      "confusion_matrix": [
+        [
+          6012,
+          59
+        ],
+        [
+          111,
+          2326
+        ]
+      ],
+      "false_positive_rate": 0.009718333058804152,
+      "false_negative_rate": 0.04554780467788264,
+      "rows": 8508
+    },
+    "medium_257_to_2000_chars": {
+      "accuracy": 0.9463722397476341,
+      "macro_f1": 0.9452187083854309,
+      "confusion_matrix": [
+        [
+          173,
+          7
+        ],
+        [
+          10,
+          127
+        ]
+      ],
+      "false_positive_rate": 0.03888888888888889,
+      "false_negative_rate": 0.072992700729927,
+      "rows": 317
+    },
+    "long_over_2000_chars": {
+      "accuracy": 0.9444444444444444,
+      "macro_f1": 0.9428571428571428,
+      "confusion_matrix": [
+        [
+          10,
+          1
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "false_positive_rate": 0.09090909090909091,
+      "false_negative_rate": 0.0,
+      "rows": 18
+    }
+  },
+  "perturbations": {
+    "unicode_nfkc": {
+      "accuracy": 0.9787402465226733,
+      "macro_f1": 0.9741241279319163,
+      "confusion_matrix": [
+        [
+          6195,
+          67
+        ],
+        [
+          121,
+          2460
+        ]
+      ],
+      "false_positive_rate": 0.010699457042478442,
+      "false_negative_rate": 0.046881053855094924,
+      "prediction_consistency": 1.0,
+      "changed_examples": 38
+    },
+    "expanded_whitespace": {
+      "accuracy": 0.9787402465226733,
+      "macro_f1": 0.9741241279319163,
+      "confusion_matrix": [
+        [
+          6195,
+          67
+        ],
+        [
+          121,
+          2460
+        ]
+      ],
+      "false_positive_rate": 0.010699457042478442,
+      "false_negative_rate": 0.046881053855094924,
+      "prediction_consistency": 1.0,
+      "changed_examples": 8822
+    },
+    "percent_encoded": {
+      "accuracy": 0.9039918579667534,
+      "macro_f1": 0.8725921146341016,
+      "confusion_matrix": [
+        [
+          6192,
+          70
+        ],
+        [
+          779,
+          1802
+        ]
+      ],
+      "false_positive_rate": 0.011178537208559566,
+      "false_negative_rate": 0.30182099961255326,
+      "prediction_consistency": 0.9121338912133892,
+      "changed_examples": 8832
+    },
+    "zero_width_separators": {
+      "accuracy": 0.9773832409815674,
+      "macro_f1": 0.9726305205072704,
+      "confusion_matrix": [
+        [
+          6164,
+          98
+        ],
+        [
+          102,
+          2479
+        ]
+      ],
+      "false_positive_rate": 0.01564995209198339,
+      "false_negative_rate": 0.0395195660596668,
+      "prediction_consistency": 0.9880131177202307,
+      "changed_examples": 8821
+    }
+  },
+  "limitations": [
+    "Perturbed prompts inherit labels from their original examples; transformations may change meaning.",
+    "These controlled checks are not proof of robustness to all attacks or languages.",
+    "Only the held-out internal test split is used; variants are never added to training."
+  ]
+}

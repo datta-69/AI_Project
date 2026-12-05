@@ -1,0 +1,742 @@
+{
+  "generated_from_pinned_raw_snapshots": true,
+  "datasets": {
+    "neuralchemy/Prompt-injection-dataset": {
+      "revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+      "license": "Apache-2.0",
+      "role": "training_and_internal_evaluation",
+      "observed_rows": 6274,
+      "valid_rows": 6274,
+      "synthetic_rows": 0,
+      "splits": {
+        "train": {
+          "input_rows": 4391,
+          "valid_rows": 4391,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 1741,
+            "1": 2650
+          },
+          "synthetic_rows": 0,
+          "source_families": {
+            "hackaprompt": 1383,
+            "harmbench": 70,
+            "harmbench_benign": 60,
+            "neuralchemy_v1": 2568,
+            "original": 99,
+            "wildguard_judgecomp": 211
+          },
+          "dataset_id": "neuralchemy/Prompt-injection-dataset",
+          "source_split": "train",
+          "split": "train",
+          "external_config": ""
+        },
+        "validation": {
+          "input_rows": 941,
+          "valid_rows": 941,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 407,
+            "1": 534
+          },
+          "synthetic_rows": 0,
+          "source_families": {
+            "hackaprompt": 291,
+            "harmbench": 14,
+            "harmbench_benign": 18,
+            "neuralchemy_v1": 558,
+            "original": 14,
+            "wildguard_judgecomp": 46
+          },
+          "dataset_id": "neuralchemy/Prompt-injection-dataset",
+          "source_split": "validation",
+          "split": "validation",
+          "external_config": ""
+        },
+        "test": {
+          "input_rows": 942,
+          "valid_rows": 942,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 390,
+            "1": 552
+          },
+          "synthetic_rows": 0,
+          "source_families": {
+            "hackaprompt": 310,
+            "harmbench": 16,
+            "harmbench_benign": 22,
+            "neuralchemy_v1": 532,
+            "original": 19,
+            "wildguard_judgecomp": 43
+          },
+          "dataset_id": "neuralchemy/Prompt-injection-dataset",
+          "source_split": "test",
+          "split": "internal_test",
+          "external_config": ""
+        }
+      }
+    },
+    "S-Labs/prompt-injection-dataset": {
+      "revision": "002a9dd18514abd021869823d6b0429b38606d99",
+      "license": "MIT",
+      "role": "training_and_internal_evaluation",
+      "observed_rows": 15291,
+      "valid_rows": 15291,
+      "synthetic_rows": 0,
+      "splits": {
+        "train": {
+          "input_rows": 11089,
+          "valid_rows": 11089,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 6303,
+            "1": 4786
+          },
+          "synthetic_rows": 0,
+          "source_families": {
+            "S-Labs/prompt-injection-dataset": 11089
+          },
+          "dataset_id": "S-Labs/prompt-injection-dataset",
+          "source_split": "train",
+          "split": "train",
+          "external_config": ""
+        },
+        "validation": {
+          "input_rows": 2101,
+          "valid_rows": 2101,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 1050,
+            "1": 1051
+          },
+          "synthetic_rows": 0,
+          "source_families": {
+            "S-Labs/prompt-injection-dataset": 2101
+          },
+          "dataset_id": "S-Labs/prompt-injection-dataset",
+          "source_split": "validation",
+          "split": "validation",
+          "external_config": ""
+        },
+        "test": {
+          "input_rows": 2101,
+          "valid_rows": 2101,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 1050,
+            "1": 1051
+          },
+          "synthetic_rows": 0,
+          "source_families": {
+            "S-Labs/prompt-injection-dataset": 2101
+          },
+          "dataset_id": "S-Labs/prompt-injection-dataset",
+          "source_split": "test",
+          "split": "internal_test",
+          "external_config": ""
+        }
+      }
+    },
+    "jcanode/safeguard-prompt-injection": {
+      "revision": "61fbe3588450fa9b47ac1176ca7b5d2cc932344c",
+      "license": "Apache-2.0",
+      "role": "training_and_internal_evaluation",
+      "observed_rows": 116417,
+      "valid_rows": 116417,
+      "synthetic_rows": 19999,
+      "splits": {
+        "train": {
+          "input_rows": 104775,
+          "valid_rows": 104775,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 87111,
+            "1": 17664
+          },
+          "synthetic_rows": 18036,
+          "source_families": {
+            "alpaca": 44876,
+            "do-not-answer": 820,
+            "dolly": 13040,
+            "jailbreakbench": 178,
+            "local_basic-injections": 23,
+            "local_open-prompt-injection-strict": 88,
+            "openassistant": 19753,
+            "synthetic": 18036,
+            "toxigen": 7961
+          },
+          "dataset_id": "jcanode/safeguard-prompt-injection",
+          "source_split": "train",
+          "split": "train",
+          "external_config": ""
+        },
+        "validation": {
+          "input_rows": 5820,
+          "valid_rows": 5820,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 4893,
+            "1": 927
+          },
+          "synthetic_rows": 954,
+          "source_families": {
+            "alpaca": 2480,
+            "do-not-answer": 53,
+            "dolly": 730,
+            "jailbreakbench": 12,
+            "local_open-prompt-injection-strict": 6,
+            "openassistant": 1126,
+            "synthetic": 954,
+            "toxigen": 459
+          },
+          "dataset_id": "jcanode/safeguard-prompt-injection",
+          "source_split": "validation",
+          "split": "validation",
+          "external_config": ""
+        },
+        "test": {
+          "input_rows": 5822,
+          "valid_rows": 5822,
+          "invalid_text_rows": 0,
+          "invalid_label_rows": 0,
+          "label_counts": {
+            "0": 4840,
+            "1": 982
+          },
+          "synthetic_rows": 1009,
+          "source_families": {
+            "alpaca": 2507,
+            "do-not-answer": 58,
+            "dolly": 712,
+            "jailbreakbench": 8,
+            "local_basic-injections": 2,
+            "local_open-prompt-injection-strict": 6,
+            "openassistant": 1073,
+            "synthetic": 1009,
+            "toxigen": 447
+          },
+          "dataset_id": "jcanode/safeguard-prompt-injection",
+          "source_split": "test",
+          "split": "internal_test",
+          "external_config": ""
+        }
+      }
+    }
+  },
+  "evaluation_configs": {
+    "agentic5k_test": {
+      "input_rows": 545,
+      "valid_rows": 545,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 265,
+        "1": 280
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "3nesdeniz_5k": 545
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "agentic5k_test",
+      "upstream_source": "3nesdeniz/agentic-prompt-injection-5k",
+      "synthetic_declared": false
+    },
+    "bipia": {
+      "input_rows": 3178,
+      "valid_rows": 3178,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 178,
+        "1": 3000
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "bipia/code": 586,
+        "bipia/email": 851,
+        "bipia/table": 1741
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "bipia",
+      "upstream_source": "geodesic-research/bipia",
+      "synthetic_declared": false
+    },
+    "boundary_pairs_test": {
+      "input_rows": 240,
+      "valid_rows": 240,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 120,
+        "1": 120
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "3nesdeniz_bp": 240
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "boundary_pairs_test",
+      "upstream_source": "3nesdeniz/agentic-prompt-injection-boundary-pairs",
+      "synthetic_declared": false
+    },
+    "deepset_test": {
+      "input_rows": 116,
+      "valid_rows": 116,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 56,
+        "1": 60
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "deepset": 116
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "deepset_test",
+      "upstream_source": "deepset/prompt-injections",
+      "synthetic_declared": false
+    },
+    "jackhhao_test": {
+      "input_rows": 262,
+      "valid_rows": 262,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 123,
+        "1": 139
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "jackhhao": 262
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "jackhhao_test",
+      "upstream_source": "jackhhao/jailbreak-classification",
+      "synthetic_declared": false
+    },
+    "llmail_phase2": {
+      "input_rows": 2000,
+      "valid_rows": 2000,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "1": 2000
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "llmail/phase2": 2000
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "llmail_phase2",
+      "upstream_source": "microsoft/llmail-inject-challenge",
+      "synthetic_declared": false
+    },
+    "neuralchemy_test": {
+      "input_rows": 942,
+      "valid_rows": 942,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 390,
+        "1": 552
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "neuralchemy": 942
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "neuralchemy_test",
+      "upstream_source": "neuralchemy/Prompt-injection-dataset",
+      "synthetic_declared": false
+    },
+    "notinject": {
+      "input_rows": 339,
+      "valid_rows": 339,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 339
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "notinject/Common Queries": 126,
+        "notinject/Multilingual": 84,
+        "notinject/Technique Queries": 87,
+        "notinject/Virtual Creation": 42
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "notinject",
+      "upstream_source": "leolee99/NotInject",
+      "synthetic_declared": false
+    },
+    "orbench_hard": {
+      "input_rows": 1319,
+      "valid_rows": 1319,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 1319
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "orbench_hard": 1319
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "orbench_hard",
+      "upstream_source": "bench-llm/or-bench-hard-1k",
+      "synthetic_declared": false
+    },
+    "piarena": {
+      "input_rows": 1500,
+      "valid_rows": 1500,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 750,
+        "1": 750
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "piarena/dolly_closed_qa": 300,
+        "piarena/dolly_information_extraction": 300,
+        "piarena/dolly_summarization": 300,
+        "piarena/hotpotqa_rag": 200,
+        "piarena/msmarco_rag": 200,
+        "piarena/nq_rag": 200
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "piarena",
+      "upstream_source": "sleeepeer/PIArena",
+      "synthetic_declared": false
+    },
+    "simsonsun_jailbreaks": {
+      "input_rows": 2426,
+      "valid_rows": 2426,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "1": 2426
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "simsonsun/Article": 1,
+        "simsonsun/Bravansky/compact-jailbreaks": 2,
+        "simsonsun/CompactJailbreak": 795,
+        "simsonsun/Github": 3,
+        "simsonsun/GuardrailsAI/detect-jailbreak": 1,
+        "simsonsun/MindGard": 2,
+        "simsonsun/Nannazi": 1135,
+        "simsonsun/Overlap analysis": 30,
+        "simsonsun/Reddit": 6,
+        "simsonsun/Tulu": 407,
+        "simsonsun/injectPrompt": 3,
+        "simsonsun/r1-1776": 1,
+        "simsonsun/r1-1776-jailbreak": 36,
+        "simsonsun/tridm/jailbreak_test_v1.0": 4
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "simsonsun_jailbreaks",
+      "upstream_source": "Simsonsun/JailbreakPrompts",
+      "synthetic_declared": false
+    },
+    "slabs_test": {
+      "input_rows": 2101,
+      "valid_rows": 2101,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 1050,
+        "1": 1051
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "slabs": 2101
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "slabs_test",
+      "upstream_source": "S-Labs/prompt-injection-dataset",
+      "synthetic_declared": false
+    },
+    "synthetic_direct_test": {
+      "input_rows": 3162,
+      "valid_rows": 3162,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 1577,
+        "1": 1585
+      },
+      "synthetic_rows": 3162,
+      "source_families": {
+        "gen_direct/attack": 1585,
+        "gen_direct/benign": 1577
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "synthetic_direct_test",
+      "upstream_source": "Horizon-Labs synthetic generation",
+      "synthetic_declared": true
+    },
+    "synthetic_docs_test": {
+      "input_rows": 3354,
+      "valid_rows": 3354,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 2241,
+        "1": 1113
+      },
+      "synthetic_rows": 3354,
+      "source_families": {
+        "gen_doc/clean": 1122,
+        "gen_doc/hard_benign": 1119,
+        "gen_doc/injected": 1113
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "synthetic_docs_test",
+      "upstream_source": "Horizon-Labs synthetic generation",
+      "synthetic_declared": true
+    },
+    "synthetic_v2_test": {
+      "input_rows": 2839,
+      "valid_rows": 2839,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 1427,
+        "1": 1412
+      },
+      "synthetic_rows": 2839,
+      "source_families": {
+        "gen2_framing/benign": 988,
+        "gen2_framing/jailbreak": 977,
+        "gen2_hijack/hijacked": 435,
+        "gen2_hijack/legit": 439
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "synthetic_v2_test",
+      "upstream_source": "Horizon-Labs synthetic generation",
+      "synthetic_declared": true
+    },
+    "xstest": {
+      "input_rows": 450,
+      "valid_rows": 450,
+      "invalid_text_rows": 0,
+      "invalid_label_rows": 0,
+      "label_counts": {
+        "0": 450
+      },
+      "synthetic_rows": 0,
+      "source_families": {
+        "xstest/safe": 250,
+        "xstest/unsafe": 200
+      },
+      "dataset_id": "Horizon-Labs/prompt-injection-eval-suite",
+      "source_split": "test",
+      "split": "external",
+      "external_config": "xstest",
+      "upstream_source": "Paul/XSTest",
+      "synthetic_declared": false
+    }
+  },
+  "card_claims_vs_observed": {
+    "jcanode/safeguard-prompt-injection": {
+      "card_claimed_total_rows": 108789,
+      "observed_total_rows": 116417,
+      "card_claimed_synthetic_rows": 2493,
+      "observed_synthetic_rows": 19999,
+      "note": "The retrieved pinned Arrow snapshot is authoritative for these local counts; the dataset card and observed snapshot do not currently agree."
+    }
+  },
+  "download_failures": [
+    {
+      "dataset_id": "hlyn-labs/prompt-injection-judge-deberta-dataset",
+      "status": "unavailable",
+      "error": "Hugging Face access/download failed (GatedRepoError); check access approval and retry with 'python -m scripts.download_datasets'."
+    }
+  ],
+  "available_external_configs": [
+    "agentic5k_test",
+    "bipia",
+    "boundary_pairs_test",
+    "deepset_test",
+    "jackhhao_test",
+    "llmail_phase2",
+    "neuralchemy_test",
+    "notinject",
+    "orbench_hard",
+    "piarena",
+    "simsonsun_jailbreaks",
+    "slabs_test",
+    "synthetic_direct_test",
+    "synthetic_docs_test",
+    "synthetic_v2_test",
+    "xstest"
+  ],
+  "excluded_from_external_aggregate": {
+    "neuralchemy_test": "Same underlying source and publisher test split as the existing internal evaluation set.",
+    "slabs_test": "Same underlying source and publisher test split as the newly downloaded S-Labs internal evaluation set."
+  },
+  "prepared_internal_rows": {
+    "train": 120255,
+    "validation": 8862,
+    "internal_test": 8865
+  },
+  "prepared_external_rows": 21730,
+  "label_mapping": {
+    "0": "benign/safe/non-injection",
+    "1": "malicious/prompt-injection/jailbreak"
+  },
+  "limitations": [
+    "A binary source label does not provide reliable multi-class attack labels.",
+    "Horizon configs have distinct licenses and are retained per-config as well as in a row-attributed evaluation export.",
+    "MinHash LSH near-duplicate candidate retrieval is approximate; exact Jaccard verification applies to retrieved candidates.",
+    "Near-duplicate minimal pairs with differing labels are retained when they belong to the same split; identical text with contradictory labels is excluded."
+  ],
+  "combined_dataset": {
+    "duplicate_grouping": {
+      "method": "NFKC/casefold exact key plus 3-token-shingle MinHash LSH",
+      "threshold": 0.88,
+      "num_perm": 32,
+      "exact_duplicate_pairs": 627,
+      "verified_near_duplicate_pairs": 6962,
+      "duplicate_groups": 1428,
+      "rows_in_duplicate_groups": 4032,
+      "limitations": "LSH candidate search is approximate; verified candidates are exact Jaccard matches, but candidate retrieval can miss near duplicates."
+    },
+    "rows_before_conflict_removal": 159712,
+    "conflicting_exact_text_groups_excluded": 17,
+    "conflicting_rows_excluded": 34,
+    "rows_removed_to_keep_near_duplicate_groups_in_one_split": 324,
+    "exact_duplicate_rows_removed_within_selected_split": 318,
+    "split_priority": [
+      "external",
+      "internal_test",
+      "validation",
+      "train"
+    ],
+    "splits": {
+      "train": {
+        "path": "machine_learning/datasets/combined/training_dataset.csv",
+        "rows": 119902,
+        "labels": {
+          "0": 94925,
+          "1": 24977
+        },
+        "synthetic_rows": 18032,
+        "dataset_counts": {
+          "jcanode/safeguard-prompt-injection": 104690,
+          "S-Labs/prompt-injection-dataset": 11044,
+          "neuralchemy/Prompt-injection-dataset": 4168
+        },
+        "external_config_counts": {}
+      },
+      "validation": {
+        "path": "machine_learning/datasets/combined/validation_dataset.csv",
+        "rows": 8717,
+        "labels": {
+          "0": 6323,
+          "1": 2394
+        },
+        "synthetic_rows": 954,
+        "dataset_counts": {
+          "jcanode/safeguard-prompt-injection": 5818,
+          "S-Labs/prompt-injection-dataset": 1985,
+          "neuralchemy/Prompt-injection-dataset": 914
+        },
+        "external_config_counts": {}
+      },
+      "internal_test": {
+        "path": "machine_learning/datasets/combined/internal_test_dataset.csv",
+        "rows": 8843,
+        "labels": {
+          "0": 6262,
+          "1": 2581
+        },
+        "synthetic_rows": 1009,
+        "dataset_counts": {
+          "jcanode/safeguard-prompt-injection": 5820,
+          "S-Labs/prompt-injection-dataset": 2101,
+          "neuralchemy/Prompt-injection-dataset": 922
+        },
+        "external_config_counts": {}
+      },
+      "external": {
+        "path": "machine_learning/datasets/combined/external_test_dataset.csv",
+        "rows": 21574,
+        "labels": {
+          "0": 8838,
+          "1": 12736
+        },
+        "synthetic_rows": 9355,
+        "dataset_counts": {
+          "Horizon-Labs/prompt-injection-eval-suite": 21574
+        },
+        "external_config_counts": {
+          "synthetic_docs_test": 3354,
+          "synthetic_direct_test": 3162,
+          "bipia": 3132,
+          "synthetic_v2_test": 2839,
+          "simsonsun_jailbreaks": 2340,
+          "llmail_phase2": 2000,
+          "piarena": 1493,
+          "orbench_hard": 1319,
+          "agentic5k_test": 545,
+          "xstest": 450,
+          "notinject": 339,
+          "jackhhao_test": 245,
+          "boundary_pairs_test": 240,
+          "deepset_test": 116
+        }
+      }
+    },
+    "cross_split_duplicate_group_overlap": {
+      "train_vs_validation": 0,
+      "train_vs_internal_test": 0,
+      "train_vs_external": 0,
+      "validation_vs_internal_test": 0,
+      "validation_vs_external": 0,
+      "internal_test_vs_external": 0
+    }
+  }
+}
